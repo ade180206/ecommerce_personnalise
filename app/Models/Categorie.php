@@ -3,8 +3,28 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Categorie extends Model
 {
-    //
+    protected $table = 'categories';
+    protected $fillable = [
+        'nom', 
+        'description',
+        'slug' ,
+        'image_path', 
+        'est_actif'
+        ];
+    protected function casts(): array
+    {
+        return [
+            'est_actif' => 'boolean',
+        ];
+    }
+
+    public function produits(): HasMany
+    {
+        return $this->hasMany(Produit::class, 'categorie_id');
+    }
+
 }

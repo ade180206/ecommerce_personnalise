@@ -1,9 +1,4 @@
 <?php
-
-// =========================================================================
-// 8. TABLE : historiques_statuts_commandes
-// Commande : php artisan make:migration creer_table_historiques_statuts_commandes
-// =========================================================================
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;

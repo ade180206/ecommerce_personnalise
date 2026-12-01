@@ -1,9 +1,4 @@
 <?php
-
-// =========================================================================
-// 3. TABLE : produits
-// Commande : php artisan make:migration creer_table_produits
-// =========================================================================
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;

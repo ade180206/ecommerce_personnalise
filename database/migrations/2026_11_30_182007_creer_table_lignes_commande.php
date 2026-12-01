@@ -1,9 +1,4 @@
 <?php
-
-// =========================================================================
-// 7. TABLE : lignes_commande
-// Commande : php artisan make:migration creer_table_lignes_commande
-// =========================================================================
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
