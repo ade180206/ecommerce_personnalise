@@ -9,18 +9,22 @@ use Illuminate\Database\Seeder;
 class ProduitSeeder extends Seeder
 {
     public function run(): void
-    {
-        $categories = Categorie::pluck('id');
-
-        if ($categories->isEmpty()) {
-            return;
-        }
-
-        Produit::factory()
-            ->count(30)
-            ->state(fn () => [
-                'categorie_id' => $categories->random(),
-            ])
-            ->create();
+{
+    if (Produit::exists()) {
+        return;
     }
+
+    $categories = Categorie::pluck('id');
+
+    if ($categories->isEmpty()) {
+        return;
+    }
+
+    Produit::factory()
+        ->count(20)
+        ->state(fn () => [
+            'categorie_id' => $categories->random(),
+        ])
+        ->create();
+}
 }

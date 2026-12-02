@@ -38,7 +38,7 @@ class User extends Authenticatable
 
     public function panier(): HasOne
     {
-        return $this->hasOne(Panier::class);
+        return $this->hasOne(Panier::class, 'user_id');
     }
 
     public function commandes(): HasMany

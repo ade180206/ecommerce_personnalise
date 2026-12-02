@@ -7,15 +7,15 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class HistoriqueStatutCommande extends Model
 {
-    protected $table = 'historiques_statuts_commandes';
+    protected $table = 'historiques_status_commandes';
 
     public const UPDATED_AT = null;
 
     protected $fillable = [
         'commande_id',
-        'ancien_statut',
-        'nouveau_statut',
         'modifie_par',
+        'acien_statut',
+        'nouveau_statut',
     ];
 
     protected function casts(): array

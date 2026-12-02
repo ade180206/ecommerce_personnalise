@@ -11,11 +11,15 @@ class Commande extends Model
     protected $table = 'commandes';
 
     protected $fillable = [
-        'numero_commande',
         'user_id',
-        'montant_total',
-        'adresse_livraison',
+        'numero_commande',
         'statut',
+        'montant_total',
+        'nom_destinataire',
+        'telephone',
+        'adresse_livraison',
+        'ville',
+        'commentaire',
     ];
 
     protected function casts(): array

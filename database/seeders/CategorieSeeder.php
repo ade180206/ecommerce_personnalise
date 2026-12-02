@@ -8,7 +8,11 @@ use Illuminate\Database\Seeder;
 class CategorieSeeder extends Seeder
 {
     public function run(): void
-    {
-        Categorie::factory()->count(8)->create();
+{
+    if (Categorie::exists()) {
+        return;
     }
+
+    Categorie::factory()->count(5)->create();
+}
 }
