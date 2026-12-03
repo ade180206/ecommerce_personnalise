@@ -17,8 +17,9 @@ class HistoriqueStatutCommandeFactory extends Factory
         return [
             'commande_id' => Commande::factory(),
             'modifie_par' => User::factory(),
-            'ancien_statut' => null,
-            'nouveau_statut' => 'pending',
+            'ancien_etat' => null,
+            'nouveau_etat' => 'pending',
+            'commentaire' => 'creation de la commande',
         ];
     }
 }

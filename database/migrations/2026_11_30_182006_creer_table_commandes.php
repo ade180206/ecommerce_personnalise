@@ -12,6 +12,8 @@ return new class extends Migration
             $table->string('numero_commande', 30)->unique();
             $table->foreignId('user_id')->constrained('users')->restrictOnDelete();
             $table->decimal('montant_total', 12, 2);
+            $table->string('nom_destinataire', 180);
+            $table->text('telephone')->nullable();
             $table->text('adresse_livraison');
             $table->string('statut', 20)->default('en_attente')->index(); // en_attente, confirmee, expediee, livree, annulee
             $table->timestamps();

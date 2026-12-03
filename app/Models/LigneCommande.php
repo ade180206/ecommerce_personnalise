@@ -1,12 +1,13 @@
 <?php
 
 namespace App\Models;
-
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class LigneCommande extends Model
 {
+    use HasFactory;
     protected $table = 'lignes_commande';
 
     protected $fillable = [
@@ -16,6 +17,7 @@ class LigneCommande extends Model
         'prix_unitaire',
         'quantite',
         'donnees_personnalisation',
+        'commentaire',
     ];
 
     protected function casts(): array

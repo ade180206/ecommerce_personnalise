@@ -7,11 +7,12 @@ return new class extends Migration
 {
     public function up(): void
     {
-        Schema::create('historiques_statuts_commandes', function (Blueprint $table) {
+        Schema::create('historiques_etat_commandes', function (Blueprint $table) {
             $table->id();
             $table->foreignId('commande_id')->constrained('commandes')->cascadeOnDelete();
-            $table->string('ancien_statut', 20)->nullable();
-            $table->string('nouveau_statut', 20);
+            $table->string('ancien_etat', 20)->nullable();
+            $table->string('nouvel_etat', 20);
+            $table->string('commentaire', 255)->nullable();
             $table->foreignId('modifie_par')->nullable()->constrained('users')->nullOnDelete();
             $table->timestamp('created_at')->useCurrent();
         });
@@ -19,6 +20,6 @@ return new class extends Migration
 
     public function down(): void
     {
-        Schema::dropIfExists('historiques_statuts_commandes');
+        Schema::dropIfExists('historiques_etat_commandes');
     }
 };

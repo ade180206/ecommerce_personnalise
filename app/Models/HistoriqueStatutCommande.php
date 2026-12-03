@@ -1,21 +1,23 @@
 <?php
 
 namespace App\Models;
-
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class HistoriqueStatutCommande extends Model
 {
-    protected $table = 'historiques_status_commandes';
+    use HasFactory;
+    protected $table = 'historiques_etat_commande';
 
     public const UPDATED_AT = null;
 
     protected $fillable = [
         'commande_id',
         'modifie_par',
-        'acien_statut',
-        'nouveau_statut',
+        'ancien_etat',
+        'nouveau_etat',
+        'commentaire',
     ];
 
     protected function casts(): array

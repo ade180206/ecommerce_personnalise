@@ -21,6 +21,8 @@ class DatabaseSeeder extends Seeder
         AdminSeeder::class,
         CategorieSeeder::class,
         ProduitSeeder::class,
+        PanierSeeder::class,
+        CommandeSeeder::class,
     ]);
     }
 }
